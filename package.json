@@ -1,0 +1,19 @@
+{
+  "name": "minecraft-wiki-mcp",
+  "version": "1.0.0",
+  "description": "Minecraft Wiki（MediaWiki API）MCP Server（stdio，零第三方依赖）",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "minecraft-wiki-mcp": "server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "private": true,
+  "license": "MIT"
+}
